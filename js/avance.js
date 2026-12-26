@@ -108,7 +108,7 @@
             <circle class="anillo__valor" cx="60" cy="60" r="54" pathLength="100" style="--pct: ${pasoXp}"></circle>
           </svg>
           <div class="jugador__escudo-wrap">
-            <img src="img/logo-geologia.jpg" alt="Escudo de Ingeniería Geológica" class="jugador__escudo" width="80" height="80">
+            <img src="img/logo-geologia.png" alt="Escudo de Ingeniería Geológica" class="jugador__escudo" width="80" height="80">
           </div>
           <span class="jugador__nivel${String(avance.nivel).length > 2 ? ' jugador__nivel--3' : ''}">
             <small>NIVEL</small><b data-cuenta="${avance.nivel}">${avance.nivel}</b>

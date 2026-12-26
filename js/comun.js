@@ -103,7 +103,7 @@ function mostrarErrorDeCarga(contenedor, error) {
 /* ---------- Escudo oficial (pie y barra superior) ---------- */
 
 function dibujarEscudo() {
-  return `<img src="img/logo-geologia.jpg" alt="Logo de Ingeniería Geológica · Facultad de Minas" class="barra__escudo-img">`;
+  return `<img src="img/logo-geologia.png" alt="Logo de Ingeniería Geológica · Facultad de Minas" class="barra__escudo-img">`;
 }
 
 
@@ -124,7 +124,7 @@ function pintarBarra() {
     <header class="barra" id="encabezado-barra">
       <div class="contenedor barra__contenido">
         <a class="barra__marca" href="index.html" aria-label="Ingeniería Geológica, inicio">
-          <span class="barra__escudo"><img src="img/logo-geologia.jpg" alt="Logo oficial de Ingeniería Geológica" class="barra__escudo-img"></span>
+          <span class="barra__escudo"><img src="img/logo-geologia.png" alt="Logo oficial de Ingeniería Geológica" class="barra__escudo-img"></span>
           <span class="barra__texto">Ingeniería Geológica<small>UNAL · Sede Medellín</small></span>
         </a>
         <button class="barra__boton-menu" id="btn-menu" type="button" aria-expanded="false" aria-controls="menu-navegacion" aria-label="Abrir menú de navegación">
@@ -188,7 +188,7 @@ function pintarPie() {
     <footer class="pie">
       <div class="pie__marca">
         <div class="pie__escudo">
-          <img src="img/logo-geologia.jpg" alt="Logo oficial de Ingeniería Geológica" class="pie__escudo-img">
+          <img src="img/logo-geologia.png" alt="Logo oficial de Ingeniería Geológica" class="pie__escudo-img">
         </div>
         <div class="pie__redes-carrera">
           <a class="pie__enlace-red" href="https://www.instagram.com/inggeounal_repres/" target="_blank" rel="noopener noreferrer" title="Instagram Oficial de Ingeniería Geológica">
@@ -268,7 +268,7 @@ function mostrarMensajeAutor() {
 
       <div class="toast-autor__cabecera">
         <div class="toast-autor__avatar" aria-hidden="true">
-          <img src="img/logo-geologia.jpg" alt="" class="toast-autor__avatar-img">
+          <img src="img/logo-geologia.png" alt="" class="toast-autor__avatar-img">
         </div>
         <div class="toast-autor__titulos">
           <span class="toast-autor__nombre">Santiago Escobar Arias</span>
